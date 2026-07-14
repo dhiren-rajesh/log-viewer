@@ -5,7 +5,7 @@ export default async function Home() {
   return (
     <div>
      <h1>Log Viewer</h1>
-      <pre>Data: {JSON.stringify(data.fileLog, null, 2)}</pre>
+      <div>Data: {JSON.stringify(data.fileLog, null, 2)}</div> {/* Convert the output to string */}
     </div>
   );
 }
